@@ -1,0 +1,31 @@
+{
+  "extraKnownMarketplaces": {
+    "ploch-dotnet": {
+      "source": {
+        "source": "github",
+        "repo": "mrploch/ploch-ai-configuration"
+      }
+    },
+    "dotnet-agent-skills": {
+      "source": {
+        "source": "github",
+        "repo": "dotnet/skills"
+      }
+    },
+    "dotnet-artisan": {
+      "source": {
+        "source": "github",
+        "repo": "novotnyllc/dotnet-artisan"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "ploch-dotnet-core@ploch-dotnet": true,
+    "dotnet@dotnet-agent-skills": true,
+    "dotnet-msbuild@dotnet-agent-skills": true,
+    "dotnet-nuget@dotnet-agent-skills": true,
+    "dotnet-test@dotnet-agent-skills": true,
+    "dotnet-upgrade@dotnet-agent-skills": true,
+    "dotnet-artisan@dotnet-artisan": true
+  }
+}
